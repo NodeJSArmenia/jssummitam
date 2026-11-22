@@ -56,7 +56,7 @@ export default {
                 start: '10:15', end: '10:30', type: 'event', title: 'Opening ceremony',
             },
             talk('10:30', '10:55', 'narek', 'To Be Announced (AI)'),
-            talk('11:00', '11:25', 'armen', 'Agents and Graphs', 'Building Knowledge Graphs for Agentic Applications'),
+            talk('11:00', '11:25', 'armen', 'Agents and Graphs', 'Building Knowledge Graphs for Agentic Applications', 'LLMs are very good at finding connections in different places and building on top of these insights: but what if we helped them? From knowledge graphs for your coding agents to graph databases for enterprise apps, this talk will help you make your data most accessible for AI agents'),
             talk('11:30', '11:55', 'lilit', 'What makes a great engineer today?', "AI is changing not just how we build software, but what we expect from the engineers building it. As traditional roles, responsibilities, and ways of working evolve, so does our understanding of what makes a great engineer. In this talk, we'll explore how AI is reshaping the software engineering profession, challenging long-established assumptions, and pushing us to rethink what it means to be a great engineer today."),
             {
                 start: '11:55', end: '12:10', type: 'break', title: '☕ Coffee & networking (15 Min)',
