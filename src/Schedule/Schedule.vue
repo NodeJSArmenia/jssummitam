@@ -62,7 +62,7 @@ export default {
                 start: '11:55', end: '12:10', type: 'break', title: '☕ Coffee & networking (15 Min)',
             },
             talk('12:10', '12:35', 'dmitri', 'The new Full-Stack Developer', 'What if Full-Stack meant more than Frontend and Backend? Let’s explore a new kind of developer who combines engineering expertise with Product Thinking and UX knowledge to build better products, not just better software.'),
-            talk('12:40', '13:05', 'armen', 'Agents and Graphs', 'Building Knowledge Graphs for Agentic Applications', 'LLMs are very good at finding connections in different places and building on top of these insights: but what if we helped them? From knowledge graphs for your coding agents to graph databases for enterprise apps, this talk will help you make your data most accessible for AI agents'),
+            talk('12:40', '13:05', 'armen', 'Agents and Graphs', 'LLMs are very good at finding connections in different places and building on top of these insights: but what if we helped them? From knowledge graphs for your coding agents to graph databases for enterprise apps, this talk will help you make your data most accessible for AI agents'),
             {
                 start: '13:05', end: '13:45', type: 'break', title: '🍽️ Lunch & networking (40 Min)',
             },
