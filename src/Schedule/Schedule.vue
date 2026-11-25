@@ -61,7 +61,7 @@ export default {
             {
                 start: '11:55', end: '12:10', type: 'break', title: '☕ Coffee & networking (15 Min)',
             },
-            talk('12:10', '12:35', 'dmitri', 'The new Full-Stack Developer', 'What if Full-Stack meant more than Frontend and Backend? Let’s explore a new kind of developer who combines engineering expertise with Product Thinking and UX knowledge to build better products, not just better software.'),
+            talk('12:10', '12:35', 'lilit', 'What makes a great engineer today?', "AI is changing not just how we build software, but what we expect from the engineers building it. As traditional roles, responsibilities, and ways of working evolve, so does our understanding of what makes a great engineer. In this talk, we'll explore how AI is reshaping the software engineering profession, challenging long-established assumptions, and pushing us to rethink what it means to be a great engineer today."),
             talk('12:40', '13:05', 'armen', 'Agents and Graphs', 'LLMs are very good at finding connections in different places and building on top of these insights: but what if we helped them? From knowledge graphs for your coding agents to graph databases for enterprise apps, this talk will help you make your data most accessible for AI agents'),
             {
                 start: '13:05', end: '13:45', type: 'break', title: '🍽️ Lunch & networking (40 Min)',
@@ -72,7 +72,7 @@ export default {
                 start: '14:40', end: '14:55', type: 'break', title: '☕ Coffee break (15 Min)',
             },
             talk('14:55', '15:20', 'ashot', 'Local-First: Bring Your Data Home', "Your data shouldn't need a server's permission to exist. This talk is about local-first web apps: what changes when the device comes first, and how to own your identity without anyone's login server."),
-            talk('15:25', '15:50', 'lilit', 'What makes a great engineer today?', "AI is changing not just how we build software, but what we expect from the engineers building it. As traditional roles, responsibilities, and ways of working evolve, so does our understanding of what makes a great engineer. In this talk, we'll explore how AI is reshaping the software engineering profession, challenging long-established assumptions, and pushing us to rethink what it means to be a great engineer today."),
+            talk('15:25', '15:50', 'dmitri', 'The new Full-Stack Developer', 'What if Full-Stack meant more than Frontend and Backend? Let’s explore a new kind of developer who combines engineering expertise with Product Thinking and UX knowledge to build better products, not just better software.'),
             {
                 start: '15:50', end: '16:00', type: 'event', title: 'Closing ceremony & group photo',
             },
