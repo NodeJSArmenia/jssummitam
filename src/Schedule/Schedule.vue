@@ -48,36 +48,35 @@ export default {
 	},
 	data: () => ({
 		comingSoon: false, // set to true to hide the agenda
-		agenda: [
+        agenda: [
             {
                 start: '09:00', end: '10:15', type: 'event', title: 'Doors open & registration',
             },
             {
                 start: '10:15', end: '10:30', type: 'event', title: 'Opening ceremony',
             },
-            talk('10:30', '10:55', 'narek', 'To Be Announced (AI)'),
-            talk('11:00', '11:25', 'armen', 'Agents and Graphs', 'Building Knowledge Graphs for Agentic Applications', 'LLMs are very good at finding connections in different places and building on top of these insights: but what if we helped them? From knowledge graphs for your coding agents to graph databases for enterprise apps, this talk will help you make your data most accessible for AI agents'),
-            talk('11:30', '11:55', 'lilit', 'What makes a great engineer today?', "AI is changing not just how we build software, but what we expect from the engineers building it. As traditional roles, responsibilities, and ways of working evolve, so does our understanding of what makes a great engineer. In this talk, we'll explore how AI is reshaping the software engineering profession, challenging long-established assumptions, and pushing us to rethink what it means to be a great engineer today."),
+            talk('10:30', '10:55', 'hovo', "How I Became an AI Engineer After 10 Years of JavaScript", "After many years of working with JavaScript, I started exploring AI by building my own AI SaaS projects with the goal of generating passive income. What began as personal experimentation eventually led me to work on AI solutions in enterprise environments. In this talk, I'll share my journey, the lessons I learned along the way, and how I transitioned into AI engineering."),
+            talk('11:00', '11:25', 'satenik', 'New project. Zero context. Now what?', "Joining a new software project has always meant navigating unfamiliar code, understanding its architecture, discovering business logic and figuring out how everything fits together. In this talk, let's explore what has changed in the AI era and how developers can approach getting familiar with a new project today."),
+            talk('11:30', '11:55', 'varik', 'Browsers Have Their Own Insecurities', "Even browsers have insecurities: JavaScriptCore and WebCore are full of memory bugs that a single web page can turn against the person viewing it. We'll go through the most common bug classes, then follow one use-after-free all the way from a crash to code execution in Safari."),
             {
                 start: '11:55', end: '12:10', type: 'break', title: '☕ Coffee & networking (15 Min)',
             },
-            talk('12:10', '12:35', 'varik', 'Browsers Have Their Own Insecurities', "Even browsers have insecurities: JavaScriptCore and WebCore are full of memory bugs that a single web page can turn against the person viewing it. We'll go through the most common bug classes, then follow one use-after-free all the way from a crash to code execution in Safari."),
-            talk('12:40', '13:05', 'ashot', 'Local-First: Bring Your Data Home', "Your data shouldn't need a server's permission to exist. This talk is about local-first web apps: what changes when the device comes first, and how to own your identity without anyone's login server."),
+            talk('12:10', '12:35', 'dmitri', 'The new Full-Stack Developer', 'What if Full-Stack meant more than Frontend and Backend? Let’s explore a new kind of developer who combines engineering expertise with Product Thinking and UX knowledge to build better products, not just better software.'),
+            talk('12:40', '13:05', 'armen', 'Agents and Graphs', 'Building Knowledge Graphs for Agentic Applications', 'LLMs are very good at finding connections in different places and building on top of these insights: but what if we helped them? From knowledge graphs for your coding agents to graph databases for enterprise apps, this talk will help you make your data most accessible for AI agents'),
             {
-                start: '13:05', end: '13:25', type: 'break', title: '🍽️ Lunch & networking (20 Min)',
+                start: '13:05', end: '13:45', type: 'break', title: '🍽️ Lunch & networking (40 Min)',
             },
-            talk('13:25', '13:50', 'dmitri', 'The new Full-Stack Developer', 'What if Full-Stack meant more than Frontend and Backend? Let’s explore a new kind of developer who combines engineering expertise with Product Thinking and UX knowledge to build better products, not just better software.'),
-            talk('13:55', '14:20', 'gnel', 'Write the Spec, Not the Prompt', 'AI writes code faster than any team can review it, and without a shared source of truth, the result is sloppy, drifting code that nobody fully understands, built from prompts that start from scratch every time. This talk is about spec-driven development: how a living spec, written in a language both product and developers speak, keeps the domain in sync, and how organizing prompts and memory around it helps AI agents build what the team actually meant.'),
-            talk('14:25', '14:50', 'satenik', 'New project. Zero context. Now what?', "Joining a new software project has always meant navigating unfamiliar code, understanding its architecture, discovering business logic and figuring out how everything fits together. In this talk, let's explore what has changed in the AI era and how developers can approach getting familiar with a new project today."),
+            talk('13:45', '14:10', 'nairi', 'Production Incidents', "€500,000 in financial losses, 6-hour overnight debugging sessions, 3 a.m. meetings, sleepless nights, burnout, and even hospital visits. This talk is about the harsh reality of production incidents, lessons learned under pressure, and what it takes to keep critical systems running when everything goes wrong."),
+            talk('14:15', '14:40', 'gnel', 'Write the Spec, Not the Prompt', 'AI writes code faster than any team can review it, and without a shared source of truth, the result is sloppy, drifting code that nobody fully understands, built from prompts that start from scratch every time. This talk is about spec-driven development: how a living spec, written in a language both product and developers speak, keeps the domain in sync, and how organizing prompts and memory around it helps AI agents build what the team actually meant.'),
             {
-                start: '14:50', end: '15:05', type: 'break', title: '☕ Coffee break (15 Min)',
+                start: '14:40', end: '14:55', type: 'break', title: '☕ Coffee break (15 Min)',
             },
-            talk('15:05', '15:30', 'hovo', "How I Became an AI Engineer After 10 Years of JavaScript", "After many years of working with JavaScript, I started exploring AI by building my own AI SaaS projects with the goal of generating passive income. What began as personal experimentation eventually led me to work on AI solutions in enterprise environments. In this talk, I'll share my journey, the lessons I learned along the way, and how I transitioned into AI engineering."),
-            talk('15:35', '16:00', 'nairi', 'Production Incidents', "€500,000 in financial losses, 6-hour overnight debugging sessions, 3 a.m. meetings, sleepless nights, burnout, and even hospital visits. This talk is about the harsh reality of production incidents, lessons learned under pressure, and what it takes to keep critical systems running when everything goes wrong."),
+            talk('14:55', '15:20', 'ashot', 'Local-First: Bring Your Data Home', "Your data shouldn't need a server's permission to exist. This talk is about local-first web apps: what changes when the device comes first, and how to own your identity without anyone's login server."),
+            talk('15:25', '15:50', 'lilit', 'What makes a great engineer today?', "AI is changing not just how we build software, but what we expect from the engineers building it. As traditional roles, responsibilities, and ways of working evolve, so does our understanding of what makes a great engineer. In this talk, we'll explore how AI is reshaping the software engineering profession, challenging long-established assumptions, and pushing us to rethink what it means to be a great engineer today."),
             {
-                start: '16:00', end: '16:10', type: 'event', title: 'Closing ceremony & group photo',
+                start: '15:50', end: '16:00', type: 'event', title: 'Closing ceremony & group photo',
             },
-		],
+        ],
 	}),
 };
 </script>
