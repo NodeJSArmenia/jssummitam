@@ -28,9 +28,6 @@
               <ul v-if="item.panelists" class="panelists" aria-label="Panelists">
                 <li v-for="panelist in item.panelists" :key="panelist.link" class="panelist">
                   <img v-if="panelist.img" class="schedule-item-speaker-image" :src="panelist.img" alt="" />
-                  <span v-else class="schedule-item-speaker-image initials" aria-hidden="true">
-                    {{ panelist.initials }}
-                  </span>
                   <div>
                     <a :href="panelist.link" target="_blank" rel="noopener noreferrer">{{ panelist.name }}</a>
                     <div class="panelist-position">{{ panelist.position }}</div>
@@ -225,15 +222,6 @@ export default {
 
     .schedule-item-speaker-image {
         flex-shrink: 0;
-    }
-
-    .initials {
-        display: grid;
-        place-items: center;
-        background: $bg-primary;
-        color: #fff;
-        font-size: 12px;
-        font-weight: 600;
     }
 
     a {

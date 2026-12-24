@@ -44,8 +44,8 @@ export default {
 		ninjaType: 'Akatsuki, Leaf Village',
 	},
 	melik: {
+		img: `${serverUri}/2026-speaker/21.png`,
 		name: 'Melik Karapetyan',
-		initials: 'MK',
 		position: 'Senior Engineering Director @ Krisp',
 		link: 'https://www.linkedin.com/in/melontron/',
 	},
