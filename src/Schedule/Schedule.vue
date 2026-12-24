@@ -25,6 +25,18 @@
                 />
                 <span class="schedule-item-speaker-name">{{ item.speaker.name }}</span>
               </div>
+              <ul v-if="item.panelists" class="panelists" aria-label="Panelists">
+                <li v-for="panelist in item.panelists" :key="panelist.link" class="panelist">
+                  <img v-if="panelist.img" class="schedule-item-speaker-image" :src="panelist.img" alt="" />
+                  <span v-else class="schedule-item-speaker-image initials" aria-hidden="true">
+                    {{ panelist.initials }}
+                  </span>
+                  <div>
+                    <a :href="panelist.link" target="_blank" rel="noopener noreferrer">{{ panelist.name }}</a>
+                    <div class="panelist-position">{{ panelist.position }}</div>
+                  </div>
+                </li>
+              </ul>
             </div>
           </li>
         </ol>
@@ -71,7 +83,11 @@ export default {
 				start: '14:10', end: '14:25', type: 'break', title: 'Coffee break · 15 min',
 			},
 			{
-				start: '14:25', end: '15:05', type: 'event', title: 'Panel discussion · 40 min',
+				start: '14:25',
+				end: '15:05',
+				type: 'event',
+				title: 'Panel discussion · 40 min',
+				panelists: [speakers.nairi, speakers.hovo, speakers.lilit, speakers.melik],
 			},
 			talk('15:10', '15:35', 'armen', 'Agents and Graphs', 'LLMs are very good at finding connections in different places and building on top of these insights: but what if we helped them? From knowledge graphs for your coding agents to graph databases for enterprise apps, this talk will help you make your data most accessible for AI agents'),
 			talk('15:40', '16:05', 'dmitri', 'The new Full-Stack Developer', 'What if Full-Stack meant more than Frontend and Backend? Let’s explore a new kind of developer who combines engineering expertise with Product Thinking and UX knowledge to build better products, not just better software.'),
@@ -190,6 +206,57 @@ export default {
 .-event .schedule-item-title {
     text-transform: uppercase;
     letter-spacing: 0.5px;
+}
+
+.panelists {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 16px;
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.panelist {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    line-height: 1.35;
+
+    .schedule-item-speaker-image {
+        flex-shrink: 0;
+    }
+
+    .initials {
+        display: grid;
+        place-items: center;
+        background: $bg-primary;
+        color: #fff;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+    a {
+        color: $text-primary;
+        font-weight: 600;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+
+        &:hover, &:focus {
+            color: $bg-primary;
+        }
+    }
+
+    &-position {
+        font-size: 13px;
+        opacity: 0.8;
+    }
+}
+
+@media (max-width: 760px) {
+    .panelists {
+        grid-template-columns: 1fr;
+    }
 }
 
 .-break .schedule-item {

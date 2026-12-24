@@ -43,6 +43,12 @@ export default {
 		narutoImg: `${serverUri}/2026-speaker/naruto/36.png`,
 		ninjaType: 'Akatsuki, Leaf Village',
 	},
+	melik: {
+		name: 'Melik Karapetyan',
+		initials: 'MK',
+		position: 'Senior Engineering Director @ Krisp',
+		link: 'https://www.linkedin.com/in/melontron/',
+	},
 	dmitri: {
 		img: `${serverUri}/2026-speaker/14.jpg`,
 		name: 'Dmitri Eryomin',
