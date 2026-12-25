@@ -47,7 +47,7 @@ export default {
 		ninjas: [
 			{
 				// order on the page
-				members: ['hovo', 'satenik', 'nairi', 'lilit', 'dmitri', 'varik', 'ashot', 'armen', 'gnel']
+				members: ['hovo', 'satenik', 'nairi', 'lilit', 'dmitri', 'varik', 'armen', 'gnel']
 					.map(id => speakers[id]),
 			},
 		],

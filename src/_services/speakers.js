@@ -65,14 +65,6 @@ export default {
 		narutoImg: `${serverUri}/team/naruto/28.png`,
 		ninjaType: 'Kazekage, Sand Village',
 	},
-	ashot: {
-		img: `${serverUri}/2026-speaker/11.jpg`,
-		name: 'Ashot Hovhannisyan',
-		position: 'Sr. Software Engineer @ Krisp',
-		link: 'https://www.linkedin.com/in/iamashot/',
-		narutoImg: `${serverUri}/2026-speaker/naruto/37.png`,
-		ninjaType: 'Chunin, Cloud Village',
-	},
 	armen: {
 		img: `${serverUri}/2026-speaker/20.jpg`,
 		name: 'Armen Vardanyan',
