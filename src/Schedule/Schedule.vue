@@ -84,7 +84,7 @@ export default {
 				end: '15:05',
 				type: 'event',
 				title: 'Panel discussion · 40 min',
-				panelists: [speakers.nairi, speakers.hovo, speakers.lilit, speakers.suren],
+				panelists: [speakers.nairi, speakers.hovo, speakers.lilit, speakers.suren, speakers.gor],
 			},
 			talk('15:10', '15:35', 'armen', 'Agents and Graphs', 'LLMs are very good at finding connections in different places and building on top of these insights: but what if we helped them? From knowledge graphs for your coding agents to graph databases for enterprise apps, this talk will help you make your data most accessible for AI agents'),
 			talk('15:40', '16:05', 'dmitri', 'The new Full-Stack Developer', 'What if Full-Stack meant more than Frontend and Backend? Let’s explore a new kind of developer who combines engineering expertise with Product Thinking and UX knowledge to build better products, not just better software.'),

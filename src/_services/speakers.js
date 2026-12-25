@@ -49,6 +49,12 @@ export default {
 		position: 'Head of Web Engineering @ Krisp',
 		link: 'https://www.linkedin.com/in/suren-gasparyan-076234ab/',
 	},
+	gor: {
+		img: `${serverUri}/team/3.jpg`,
+		name: 'Gor Gharagyozyan',
+		position: 'Senior Software Engineer @ Adobe',
+		link: 'https://www.linkedin.com/in/gor-gharagyozyan/',
+	},
 	dmitri: {
 		img: `${serverUri}/2026-speaker/14.jpg`,
 		name: 'Dmitri Eryomin',
